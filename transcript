@@ -1,0 +1,30 @@
+# Reading C:/altera/91/modelsim_ase/tcl/vsim/pref.tcl 
+# Loading project lab6_Berezh
+vsim work.test_sum
+# vsim work.test_sum 
+# Loading work.test_sum
+# Loading work.my_sum
+# Loading work.bitsum
+# Loading work.ref_sum
+run -all
+# 		 Time Ain Bin Ci res_my cm res_ref cr
+#                    0     1     2    0     3       0       3      0
+#                   50     5     2    0     7       0       7      0
+#                  100     1    10    0    11       0      11      0
+#                  150     5    10    0    15       0      15      0
+#                  200     1     2    1     4       0       4      0
+#                  250     5     2    1     8       0       8      0
+#                  300     1    10    1    12       0      12      0
+#                  350     5    10    1     0       1       0      1
+# ** Note: $finish    : C:/altera/91/modelsim_ase/examples/Berezh_tb.v(13)
+#    Time: 400 ps  Iteration: 0  Instance: /test_sum
+# 1
+# Break in Module test_sum at C:/altera/91/modelsim_ase/examples/Berezh_tb.v line 13
+add wave sim:/test_sum/*
+run -all
+do C:/altera/91/modelsim_ase/examples/Berezh_sum.v
+# ** Error: invalid command name "module"
+# Error in macro C:\altera\91\modelsim_ase\examples\Berezh_sum.v line 1
+# invalid command name "module"
+#     while executing
+# "module my_sum (Ain, Bin, Ci, Sout, Co)"
